@@ -68,3 +68,12 @@ Add genuine AWS console screenshots and test results for components actually dep
 
 ## Optional demonstration
 If deployed, add a public application URL or a short demonstration video. Do not expose administrative interfaces or sensitive data.
+
+## Services used
+- VPC with public and private subnets across two Availability Zones
+- Application Load Balancer with WAF
+- Auto Scaling group of EC2 instances
+- CloudFront and Route 53
+- Multi-AZ RDS database
+- Systems Manager Session Manager
+- CloudWatch and SNS
